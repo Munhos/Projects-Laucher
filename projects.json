@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Cards Back",
+    "path": "C:/Users/julio/Desktop/Programa\u00e7\u00e3o/managemet_op_cards",
+    "command": "npm run start:dev"
+  },
+  {
+    "name": "Cards Front",
+    "path": "C:/Users/julio/Desktop/Programa\u00e7\u00e3o/managemet_op_cards_front",
+    "command": "npm run dev"
+  }
+]
